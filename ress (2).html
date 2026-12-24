@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>treaasurestore ress</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="treaasurestore ress">
+<meta property="og:description" content="Harga reseller murah &amp; lengkap: Streaming, Editing, VPN, Game, Edu.">
+<meta property="og:image" content="https://treaasurestore-ress.vercel.app/banner.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://treaasurestore-ress.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8D%B5%3C/text%3E%3C/svg%3E">
+<meta name="claude:search" content="Halaman untuk reseller bertema strawberry matcha dengan suasana Natal dan Tahun Baru. Berisi katalog harga reseller, cara daftar, materi promosi siap salin, dan tanya jawab.">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none!important}
+:root{color-scheme:light;--bg:#fff3f4;--card:#fff;--ink:#3b2a2e;--pink:#c92f55;--matcha:#4f6b2f;--soft:#dcebc0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#22181b;--card:#31242a;--ink:#fbeaec;--pink:#ff8aa5;--matcha:#b5d188;--soft:#3a4a27}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#22181b;--card:#31242a;--ink:#fbeaec;--pink:#ff8aa5;--matcha:#b5d188;--soft:#3a4a27}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,sans-serif}
+h1,h2,h3{font-family:'Baloo 2',cursive;line-height:1.15;margin:0 0 10px}
+h1{font-size:clamp(2.1rem,9vw,3.6rem);color:var(--pink)}h2{color:var(--matcha);font-size:1.7rem}
+header,section,footer{max-width:760px;margin:auto;padding:28px 18px}header{text-align:center}
+.lampu{display:flex;justify-content:space-around;border-top:2px solid var(--matcha)}
+.lampu i{width:12px;height:17px;border-radius:50%;background:var(--pink);animation:k 1.6s infinite alternate}
+.lampu i:nth-child(even){background:#8fb04e;animation-delay:.8s}@keyframes k{to{opacity:.35}}
+.salju{position:fixed;top:-30px;pointer-events:none;animation:j linear infinite}@keyframes j{to{transform:translateY(110vh) rotate(360deg)}}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card,details{background:var(--card);border-radius:18px;padding:16px;border:2px solid var(--soft)}
+.harga{font:800 1.5rem 'Baloo 2';color:var(--pink)}
+.btn{display:inline-block;border:0;border-radius:99px;background:var(--pink);color:var(--bg);font:700 1rem Nunito;padding:11px 20px;cursor:pointer;text-decoration:none}
+textarea{width:100%;padding:11px;border-radius:12px;border:2px solid var(--soft);background:var(--card);color:var(--ink);font:inherit;margin-bottom:10px;resize:vertical}
+select,input{width:100%;padding:11px;border-radius:12px;border:2px solid var(--soft);background:var(--card);color:var(--ink);font:inherit;margin-bottom:10px}
+ol{padding-left:22px}details{margin-bottom:10px}summary{font-weight:700;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.salju{display:none}.lampu i{animation:none}}
+
+/* ===== tema treaasurestore: garis matcha, kartu pink, judul kue meleleh ===== */
+:root{--g:#3f5a2c;--head:#ffd6e0;--sec:#fffafb;--cardp:#fde8ee;--s1:#a9b97d;--s2:#fbf3dc;--mar:#7a1e46}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--g:#cfe3b0;--head:#3a2230;--sec:#2b1f25;--cardp:#4a2b37;--s1:#34432a;--s2:#2b2a24}}
+:root[data-theme=dark]{--g:#cfe3b0;--head:#3a2230;--sec:#2b1f25;--cardp:#4a2b37;--s1:#34432a;--s2:#2b2a24}
+body{font-family:Fredoka,Nunito,sans-serif;background:repeating-linear-gradient(90deg,var(--s1) 0 48px,var(--s2) 48px 96px) var(--s2)}
+h1,h2,h3{font-family:Fredoka,'Baloo 2',sans-serif;font-weight:600}
+header{max-width:none;margin:0;background:var(--head);border-bottom:3px solid var(--g);padding:26px max(18px,calc((100% - 724px)/2)) 30px}
+.lampu{background:var(--head);border-top:0;padding:6px 0 0}
+section{background:var(--sec);border:3px solid var(--g);border-radius:22px;margin:18px auto;width:calc(100% - 24px);box-shadow:0 5px 0 rgba(63,90,44,.25)}
+.card,details{background:var(--cardp);border:3px solid var(--g);border-radius:18px}
+.harga{font-family:Fredoka;font-weight:600}
+.btn{border:2px solid var(--g);background:var(--g);color:var(--sec);font-family:Fredoka;font-weight:500}
+input,select,textarea{border:2px solid var(--g);background:var(--sec);font-family:Fredoka}
+footer{max-width:none;margin:30px 0 0;background:var(--head);border-top:3px solid var(--g);padding:26px 18px 40px}
+footer b{display:block;font:400 clamp(2rem,8vw,3.4rem) Pacifico,cursive;color:var(--g);-webkit-text-stroke:2px var(--mar);paint-order:stroke fill;margin-bottom:6px}
+.melt{position:relative;display:inline-block;max-width:100%;padding-bottom:.45em}
+.melt>b{position:relative;z-index:2;display:block;font-weight:600;background:linear-gradient(180deg,#ffd0de,#ff9fba);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(.06em 0 0 var(--mar)) drop-shadow(-.06em 0 0 var(--mar)) drop-shadow(0 .06em 0 var(--mar)) drop-shadow(0 -.06em 0 var(--mar))}
+.dr{position:absolute;z-index:1;top:calc(100% - .75em);width:.3em;height:var(--h);margin-left:-.15em;background:#ff9fba;border:2px solid var(--mar);border-top:0;border-radius:0 0 .3em .3em;transform-origin:top;animation:dp var(--d) ease-in-out infinite alternate}
+@keyframes dp{from{transform:scaleY(.65)}to{transform:scaleY(1.2)}}
+@media(prefers-reduced-motion:reduce){.dr{animation:none}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="lampu"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header>
+<div style="font-size:3rem">🍓🎄🍵</div>
+<h1>welcome, selamat bergabung ke reseller treaasurestore</h1>
+<p>Semua kebutuhan reseller ada di sini. Cek harga reseller, lalu salin promonya.</p>
+<a class="btn" href="#daftar">Daftar jadi reseller</a>
+</header>
+<section><h2>Katalog harga</h2><p id="kat"></p><div class="grid" id="katalog"></div>
+<div id="refund" hidden>
+<p>Hitung pengembalian dana sesuai sisa masa aktif paket.</p>
+<div class="card">
+<label for="rf_h">Harga yang dibayar (Rp)</label><input id="rf_h" type="number" min="0" inputmode="numeric" placeholder="mis. 25000">
+<label for="rf_d">Durasi paket (hari)</label><input id="rf_d" type="number" min="1" inputmode="numeric" value="30">
+<label for="rf_m">Tanggal mulai aktif</label><input id="rf_m" type="date">
+<label for="rf_k">Tanggal mulai kendala</label><input id="rf_k" type="date">
+<label for="rf_p">Potongan admin (%)</label><input id="rf_p" type="number" min="0" max="100" inputmode="decimal" value="0">
+<p id="rf_hasil" role="status" style="white-space:pre-line"></p>
+<button class="btn" id="rf_salin" type="button" hidden>Salin rincian</button> <button class="btn" id="rf_bagi" type="button" hidden>Bagikan struk</button>
+</div></div></section>
+<section id="daftar"><h2>Cara daftar</h2>
+<ol><li>Isi nama dan username jualan medsosmu di bawah.</li><li>Kirim lewat WhatsApp ke admin.</li><li>Tunggu konfirmasi dan info order pertama.</li></ol>
+<input id="nama" placeholder="Nama kamu" aria-label="Nama"><input id="medsos" placeholder="Username jualan di medsos (mis. IG @tokokamu)" aria-label="Username jualan di medsos">
+<a class="btn" id="wa" target="_blank" rel="noopener">Kirim ke WhatsApp</a></section>
+<section><h2>RULES RESELLER TREAASURESTORE</h2><div class="card"><p>Sebelum bergabung, pastikan sudah membaca dan memahami ketentuan berikut:</p><ol>
+<li>Reseller wajib memahami produk dan layanan yang dijual.</li>
+<li>Dilarang mengubah harga jual di bawah harga minimum yang telah ditentukan.</li>
+<li>Pembayaran wajib dilakukan sebelum pesanan diproses.</li>
+<li>Reseller bertanggung jawab atas pesanan yang diberikan kepada customer.</li>
+<li>Dilarang menyalahgunakan akun atau membagikan informasi akun kepada pihak yang tidak berkepentingan.</li>
+<li>Kendala terkait produk wajib dilaporkan dengan menyertakan bukti yang jelas.</li>
+<li>Dilarang menggunakan produk atau layanan untuk pemakaian pribadi. Produk hanya boleh dijual kembali kepada customer.</li>
+<li>Reseller diharapkan menjaga komunikasi dan memberikan pelayanan yang baik kepada customer.</li></ol><p>Dengan bergabung sebagai reseller, berarti kamu dianggap sudah membaca dan menyetujui seluruh ketentuan di atas.<br>Terima kasih sudah menjadi bagian dari reseller kami. Happy selling! ♡</p></div></section>
+<section><h2>Materi promosi</h2><div class="grid" id="promo"></div></section>
+<section id="admin" hidden><h2>Admin</h2>
+<div class="card" id="login"><input id="em" type="email" placeholder="Email admin" autocomplete="username" aria-label="Email"><input id="pw" type="password" placeholder="Password" autocomplete="current-password" aria-label="Password"><button class="btn" id="masuk">Masuk</button><p id="pesan" role="status"></p></div>
+<div id="panel" hidden>
+<div style="margin-bottom:12px"><button class="btn" id="tb1">Produk</button> <button class="btn" id="tb2">Order &amp; Rekap</button></div>
+<div id="tabProduk">
+<div class="card"><h3 id="jf">Tambah produk</h3>
+<input id="f_ikon" value="🍓" placeholder="Ikon (emoji)" aria-label="Ikon">
+<input id="f_nama" placeholder="Nama" aria-label="Nama">
+<input id="f_kat" list="kats" placeholder="Kategori (Streaming / Editing / VPN / Game / Edu)" aria-label="Kategori"><datalist id="kats"><option value="Streaming"><option value="Editing"><option value="VPN"><option value="Game"><option value="Edu"></datalist>
+<textarea id="f_pil" rows="4" placeholder="Pilihan paket, satu per baris: Nama|Harga reseller (contoh: Sharing 1 Bulan|18000)" aria-label="Pilihan paket"></textarea>
+<textarea id="f_desk" rows="2" placeholder="Deskripsi (boleh kosong)" aria-label="Deskripsi"></textarea>
+<button class="btn" id="simpan">Simpan</button> <button class="btn" id="batal" hidden>Batal edit</button><p id="pesan2" role="status"></p></div>
+<h3 style="margin-top:20px">Daftar produk</h3><div id="baris"></div>
+</div>
+<div id="tabOrder" hidden>
+<div class="card"><h3>Catat order</h3>
+<input id="o_res" list="ress" placeholder="Nama reseller" aria-label="Nama reseller"><datalist id="ress"></datalist>
+<select id="o_p" aria-label="Produk"></select><select id="o_v" aria-label="Pilihan paket"></select>
+<input id="o_q" type="number" min="1" value="1" aria-label="Jumlah">
+<input id="o_t" type="date" aria-label="Tanggal">
+<button class="btn" id="o_simpan">Simpan order</button><p id="pesan3" role="status"></p></div>
+<h3 style="margin-top:20px">Rekap reseller</h3>
+<select id="o_per" aria-label="Periode"><option value="0">Semua waktu</option><option value="30">30 hari terakhir</option><option value="7">7 hari terakhir</option></select>
+<div id="rekap"></div>
+<h3 style="margin-top:20px">Order terakhir</h3><div id="riwayat"></div></div>
+<button class="btn" id="keluar">Keluar</button></div>
+</section>
+<footer style="text-align:center"><b>treaasurestore</b>Selamat Natal dan Tahun Baru 2027 🎁</footer>
+<script>
+// GANTI DATA DI SINI (ini cuma data cadangan; data asli diatur lewat #admin)
+const ADMIN="6283114862965";
+// {e:ikon, n:nama, k:kategori, v:[{n:nama pilihan, j:harga jual, r:harga reseller}]}
+const produk=[
+{e:"🎬",n:"Streaming",k:"Streaming",v:[{n:"Sharing 1 bulan",j:25000,r:18000},{n:"Sharing 2 bulan",j:45000,r:33000}]},
+{e:"✂️",n:"Editing Pro",k:"Editing",v:[{n:"1 bulan",j:20000,r:14000}]},
+{e:"🔒",n:"VPN",k:"VPN",v:[{n:"1 bulan",j:15000,r:10000}]},
+{e:"🎮",n:"Top up game",k:"Game",v:[{n:"Standar",j:22000,r:19000}]}];
+const promo=[["🎄","Christmas sale","#c92f55","🎄 CHRISTMAS SALE 🎄\nLibur Natal makin seru!\n🎬 Streaming\n✂️ Editing\n🔒 VPN\n🎮 Top up game\nChat aku buat cek harga 🍓"],["🎆","New year, new mood","#4f6b2f","🎆 NEW YEAR, NEW MOOD 🎆\nMalam tahun baru enaknya nonton, ngedit, atau mabar?\nSemua bisa order di aku 🍵\nChat sekarang ya ✨"],["🍓","Open order","#a8234a","🍓 OPEN ORDER 🍵\nStreaming • Editing • VPN • Game\nTanya dulu boleh banget, langsung chat aku 💌"]];
+const $=id=>document.getElementById(id),rp=n=>"Rp"+(+n||0).toLocaleString("id-ID");
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function tampil(k){$("refund").hidden=k!=="Refund";$("katalog").hidden=k==="Refund";$("katalog").innerHTML=produk.filter(x=>k==="Semua"||x.k.toLowerCase()===k.toLowerCase()).map(x=>`<div class="card"><div style="font-size:2.4rem">${esc(x.e)}</div><h3>${esc(x.n)}</h3>${x.d?`<p style="margin:0 0 6px;font-size:.9rem;opacity:.8">${esc(x.d)}</p>`:""}${x.v.map(a=>`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px dashed var(--soft);padding:6px 0"><span>${esc(a.n)}</span><b class="harga" style="font-size:1.15rem">${rp(a.r)}</b></div>`).join("")}</div>`).join("");[...$("kat").children].forEach(b=>{b.style.opacity=b.textContent===k?1:.55;b.setAttribute("aria-pressed",b.textContent===k)})}
+["Semua","Streaming","Editing","VPN","Game","Edu","Refund"].forEach(k=>{const b=document.createElement("button");b.className="btn";b.style.margin="0 6px 6px 0";b.textContent=k;b.onclick=()=>tampil(k);$("kat").append(b)});
+tampil("Semua");
+function link(){$("wa").href=`https://wa.me/${ADMIN}?text=`+encodeURIComponent(`Halo admin, aku mau daftar reseller. Nama: ${$("nama").value}. Username jualan: ${$("medsos").value}.`)}
+$("nama").oninput=$("medsos").oninput=link;link();
+promo.forEach(([ikon,judul,warna,teks])=>{const d=document.createElement("div");d.className="card";d.innerHTML=`<div style="background:${warna};color:#fff;border-radius:14px;aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:16px;border:6px double #dcebc0"><div style="font-size:3.5rem">${ikon}</div><div style="font:800 2rem/1.1 'Baloo 2'">${judul}</div><div>Streaming, editing, VPN, game</div><div style="font-size:1.6rem">🍓🍵🎁</div></div><p style="white-space:pre-line">${teks}</p><button class="btn">Salin caption</button>`;const b=d.querySelector("button");b.onclick=async()=>{try{await navigator.clipboard.writeText(teks);b.textContent="Caption tersalin ✓"}catch(e){getSelection().selectAllChildren(d.querySelector("p"));b.textContent="Tekan lama untuk salin"}};$("promo").append(d)});
+for(let i=0;i<18;i++){const s=document.createElement("span");s.className="salju";s.setAttribute("aria-hidden","true");s.textContent=["❄️","🍓","🍃","❄️"][i%4];s.style.cssText=`left:${Math.random()*96}%;animation-duration:${8+Math.random()*9}s;animation-delay:-${Math.random()*15}s;font-size:${10+Math.random()*10}px;opacity:.6`;document.body.append(s)}
+// ===== KALKULATOR REFUND =====
+// Rumus: harga x sisa hari / durasi, lalu dikurangi potongan admin (%)
+let rfTeks="";
+function hitungRefund(){const h=+$("rf_h").value,d=Math.floor(+$("rf_d").value),m=$("rf_m").value,k=$("rf_k").value,p=+$("rf_p").value,o=$("rf_hasil");
+$("rf_salin").hidden=$("rf_bagi").hidden=true;$("rf_bagi").textContent="Bagikan struk";$("rf_salin").textContent="Salin rincian";
+if(!(h>0)||!(d>0)||!m||!k){o.textContent="Isi harga, durasi, dan kedua tanggal dulu.";return}
+if(k<m){o.textContent="Tanggal kendala tidak boleh sebelum tanggal mulai aktif.";return}
+if(!(p>=0&&p<=100)){o.textContent="Potongan admin harus 0 sampai 100%.";return}
+const pakai=Math.min(d,Math.round((new Date(k)-new Date(m))/864e5)),sisa=d-pakai,kotor=h*sisa/d,hasil=Math.floor(kotor*(100-p)/100);
+rfTeks=`Rincian refund\nHarga: ${rp(h)}\nDurasi: ${d} hari\nTerpakai: ${pakai} hari\nSisa: ${sisa} hari\nPotongan admin: ${p}%\nTotal refund: ${rp(hasil)}`;
+o.textContent=rfTeks;$("rf_salin").hidden=$("rf_bagi").hidden=false}
+["rf_h","rf_d","rf_m","rf_k","rf_p"].forEach(i=>$(i).oninput=hitungRefund);hitungRefund();
+$("rf_salin").onclick=async()=>{try{await navigator.clipboard.writeText(rfTeks);$("rf_salin").textContent="Rincian tersalin ✓"}catch(e){getSelection().selectAllChildren($("rf_hasil"));$("rf_salin").textContent="Tekan lama untuk salin"}};
+// struk digambar jadi PNG, lalu dibagikan (atau diunduh kalau HP/browser tidak mendukung)
+function gambarStruk(){const c=document.createElement("canvas"),x=c.getContext("2d"),b=rfTeks.split("\n").slice(1),total=b.pop().split(": ")[1];
+c.width=720;c.height=820;x.fillStyle="#fffafb";x.fillRect(0,0,720,820);x.strokeStyle="#3f5a2c";x.lineWidth=8;x.strokeRect(24,24,672,772);
+const tulis=(t,px,y,font,warna,rata)=>{x.font=font;x.fillStyle=warna;x.textAlign=rata||"center";x.fillText(t,px,y)},f="Fredoka, sans-serif";
+tulis("treaasurestore",360,120,"600 54px "+f,"#c92f55");tulis("Struk refund",360,172,"500 32px "+f,"#3f5a2c");tulis("Dibuat "+tgl(hariIni()),360,214,"400 24px "+f,"#3b2a2e");
+const garis=y=>{x.setLineDash([10,8]);x.lineWidth=3;x.beginPath();x.moveTo(64,y);x.lineTo(656,y);x.stroke();x.setLineDash([])};garis(250);
+b.forEach((l,i)=>{const[k,v]=l.split(": "),y=308+i*58;tulis(k,64,y,"400 30px "+f,"#3b2a2e","left");tulis(v,656,y,"600 30px "+f,"#3b2a2e","right")});
+garis(580);tulis("Total refund",360,645,"500 32px "+f,"#3f5a2c");tulis(total,360,715,"600 60px "+f,"#c92f55");tulis("Terima kasih ♡",360,768,"400 26px "+f,"#3b2a2e");return c}
+$("rf_bagi").onclick=()=>gambarStruk().toBlob(async blob=>{const file=new File([blob],"struk-refund.png",{type:"image/png"});
+if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:"Struk refund"});return}catch(e){if(e.name==="AbortError")return}}
+const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=file.name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);$("rf_bagi").textContent="Struk diunduh ✓"});
+// ===== DASHBOARD REKAP =====
+function dashboard(R,list){const el=(tag,css,teks)=>{const e=document.createElement(tag);e.style.cssText=css;if(teks!=null)e.textContent=teks;return e};
+const atas=el("div","margin-bottom:12px");atas.className="grid";
+[["Total order",list.reduce((t,a)=>t+a.n,0)],["Reseller yang order",list.length],["Total penjualan",rp(list.reduce((t,a)=>t+a.total,0))]].forEach(([label,nilai])=>{const c=el("div","text-align:center");c.className="card";const v=el("div","font-size:1.6rem",nilai);v.className="harga";c.append(el("div","",label),v);atas.append(c)});
+const kartu=el("div","");kartu.className="card";kartu.append(el("strong","display:block;margin-bottom:8px","Paling sering order"));
+const maks=list[0].n;list.forEach((a,i)=>{const baris=el("div","margin-bottom:12px"),jalur=el("div","height:14px;border-radius:99px;background:var(--sec);border:2px solid var(--g);overflow:hidden");
+jalur.append(el("div",`height:100%;width:${a.n/maks*100}%;background:var(--pink)`));
+baris.append(el("div","font-weight:600",`${["🥇","🥈","🥉"][i]||i+1+"."} ${a.nama} — ${a.n}x order`),jalur,el("div","font-size:.9rem",`${a.item} item, ${rp(a.total)}, terakhir ${tgl(a.terakhir)}`));kartu.append(baris)});
+R.append(atas,kartu)}
+// ===== SUPABASE =====
+const SB_URL="https://xrcpirrtrxixpioervrh.supabase.co",SB_KEY="sb_publishable_iZqzvsGSNdEIedISYvt0Jw_zYgWKxfI";
+const sb=(SB_URL&&SB_KEY&&window.supabase)?supabase.createClient(SB_URL,SB_KEY):null;
+function rapikan(v){return(Array.isArray(v)?v:[]).map(a=>({n:String(a.n||""),j:+a.j||0,r:+a.r||0}))}
+async function muatDB(){if(!sb)return;try{const{data,error}=await sb.from("produk").select("*").order("urutan");if(error||!data||!data.length)return;const baru=data.map(d=>({e:d.ikon||"",n:d.nama||"",k:d.kategori||"",d:d.deskripsi||"",v:rapikan(d.varian)})).filter(x=>x.n&&x.v.length);if(!baru.length)return;produk.splice(0,produk.length,...baru);tampil("Semua")}catch(e){}}
+muatDB();
+// ===== ADMIN (buka dengan #admin di akhir link) =====
+let rows=[],editId=null;
+function parsePil(t){return t.split(/\r?\n/).map(l=>l.split("|").map(x=>x.trim())).filter(a=>a[0]).map(([n,r,j])=>{const rr=+String(r||"").replace(/\D/g,"")||0,jj=+String(j||"").replace(/\D/g,"")||rr;return{n,r:rr,j:rr}})}
+function resetForm(){editId=null;$("jf").textContent="Tambah produk";$("f_ikon").value="🍓";$("f_nama").value=$("f_kat").value=$("f_pil").value=$("f_desk").value="";$("batal").hidden=true}
+function tbl(txt,fn){const b=document.createElement("button");b.className="btn";b.style.margin="6px 6px 0 0";b.textContent=txt;b.onclick=fn;return b}
+function gambar(){const b=$("baris");b.innerHTML="";if(!rows.length){b.textContent="Belum ada produk.";return}rows.forEach(r=>{const d=document.createElement("div");d.className="card";d.style.marginBottom="10px";
+const h=document.createElement("strong");h.textContent=(r.ikon+" "+r.nama).trim()+(r.kategori?" · "+r.kategori:"");d.append(h);
+r.varian.forEach(a=>{const l=document.createElement("div");l.textContent=a.n+" — "+rp(a.r);d.append(l)});d.append(document.createElement("br"));
+d.append(tbl("Edit",()=>{editId=r.id;$("jf").textContent="Edit produk";$("f_ikon").value=r.ikon;$("f_nama").value=r.nama;$("f_kat").value=r.kategori;$("f_pil").value=r.varian.map(a=>a.n+"|"+a.r).join("\n");$("f_desk").value=r.deskripsi;$("batal").hidden=false;$("jf").scrollIntoView({behavior:"smooth"})}),
+tbl("Hapus",async()=>{if(!confirm("Hapus produk ini?"))return;const{error}=await sb.from("produk").delete().eq("id",r.id);$("pesan2").textContent=error?"Gagal hapus: "+error.message:"Terhapus ✓";if(editId===r.id)resetForm();await muatAdmin();muatDB()}));b.append(d)})}
+async function muatAdmin(){const{data,error}=await sb.from("produk").select("*").order("urutan");if(error){$("pesan2").textContent="Gagal memuat: "+error.message;return}rows=(data||[]).map(d=>({id:d.id,ikon:d.ikon||"",nama:d.nama||"",kategori:d.kategori||"",deskripsi:d.deskripsi||"",varian:rapikan(d.varian)}));gambar();isiOrderPilihan()}
+async function cekSesi(){if(!sb){$("pesan").textContent="Supabase belum diisi (SB_URL dan SB_KEY).";return}const{data}=await sb.auth.getSession();const ok=!!(data&&data.session);$("login").hidden=ok;$("panel").hidden=!ok;if(ok){muatAdmin();muatOrder()}}
+$("masuk").onclick=async()=>{$("pesan").textContent="Masuk…";if(!sb){$("pesan").textContent="Supabase belum diisi.";return}const{error}=await sb.auth.signInWithPassword({email:$("em").value.trim(),password:$("pw").value});if(error){$("pesan").textContent="Gagal masuk: "+error.message;return}$("pw").value="";$("pesan").textContent="";cekSesi()};
+$("keluar").onclick=async()=>{await sb.auth.signOut();cekSesi()};
+$("batal").onclick=resetForm;
+$("simpan").onclick=async()=>{const nama=$("f_nama").value.trim(),v=parsePil($("f_pil").value);if(!nama||!v.length){$("pesan2").textContent="Isi nama dan minimal satu pilihan paket (Nama|Harga reseller).";return}
+const d={ikon:$("f_ikon").value.trim()||"🍓",nama,kategori:$("f_kat").value.trim(),varian:v,deskripsi:$("f_desk").value.trim()};
+$("pesan2").textContent="Menyimpan…";
+const{error}=editId?await sb.from("produk").update(d).eq("id",editId):await sb.from("produk").insert({...d,urutan:rows.length});
+if(error){$("pesan2").textContent="Gagal: "+error.message;return}
+resetForm();await muatAdmin();muatDB();$("pesan2").textContent="Tersimpan ✓"};
+// ===== ORDER & REKAP =====
+let ord=[];
+const hariIni=()=>{const d=new Date();return new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10)},tgl=t=>String(t).split("-").reverse().join("/");
+function isiOrderPilihan(){const p=$("o_p");p.length=0;rows.forEach((x,i)=>p.add(new Option(x.nama,i)));isiOrderVarian()}
+function isiOrderVarian(){const x=rows[$("o_p").value],v=$("o_v");v.length=0;(x?x.varian:[]).forEach((a,i)=>v.add(new Option(a.n+" ("+rp(a.r)+")",i)))}
+async function muatOrder(){const{data,error}=await sb.from("pesanan").select("*").order("tanggal",{ascending:false}).order("id",{ascending:false}).limit(1000);if(error){$("pesan3").textContent="Gagal memuat order: "+error.message;return}ord=data||[];gambarOrder()}
+function gambarOrder(){
+$("ress").innerHTML="";[...new Set(ord.map(o=>o.reseller))].forEach(n=>{const o=document.createElement("option");o.value=n;$("ress").append(o)});
+const hari=+$("o_per").value,batas=hari?new Date(Date.now()-hari*864e5).toISOString().slice(0,10):"",g={};
+ord.filter(o=>!batas||o.tanggal>=batas).forEach(o=>{const k=o.reseller.trim().toLowerCase(),a=g[k]||(g[k]={nama:o.reseller.trim(),n:0,item:0,total:0,terakhir:""});a.n++;a.item+=o.jumlah;a.total+=o.harga*o.jumlah;if(o.tanggal>a.terakhir)a.terakhir=o.tanggal});
+const list=Object.values(g).sort((a,b)=>b.n-a.n||b.total-a.total),R=$("rekap");R.innerHTML="";
+if(!list.length)R.textContent="Belum ada order.";else dashboard(R,list);
+const H=$("riwayat");H.innerHTML="";ord.slice(0,20).forEach(o=>{const d=document.createElement("div");d.className="card";d.style.marginBottom="8px";d.textContent=`${tgl(o.tanggal)} · ${o.reseller} · ${o.produk} ${o.varian} ×${o.jumlah} = ${rp(o.harga*o.jumlah)}`;d.append(document.createElement("br"),tbl("Hapus",async()=>{if(!confirm("Hapus order ini?"))return;const{error}=await sb.from("pesanan").delete().eq("id",o.id);$("pesan3").textContent=error?"Gagal hapus: "+error.message:"Order dihapus ✓";muatOrder()}));H.append(d)})}
+$("o_p").onchange=isiOrderVarian;$("o_per").onchange=gambarOrder;$("o_t").value=hariIni();
+$("o_simpan").onclick=async()=>{const x=rows[$("o_p").value],a=x&&x.varian[$("o_v").value],nama=$("o_res").value.trim(),q=Math.max(1,Math.floor(+$("o_q").value||1));
+if(!nama||!a){$("pesan3").textContent="Isi nama reseller dan pilih produk dulu.";return}
+const{error}=await sb.from("pesanan").insert({reseller:nama,produk:x.nama,varian:a.n,harga:a.r,jumlah:q,tanggal:$("o_t").value||hariIni()});
+if(error){$("pesan3").textContent="Gagal: "+error.message;return}
+$("o_res").value="";$("o_q").value=1;$("pesan3").textContent="Order tercatat ✓";muatOrder()};
+function tab(t){$("tabProduk").hidden=t!=="produk";$("tabOrder").hidden=t!=="order";$("tb1").style.opacity=t==="produk"?1:.55;$("tb2").style.opacity=t==="order"?1:.55}
+$("tb1").onclick=()=>tab("produk");$("tb2").onclick=()=>tab("order");tab("produk");
+function route(){const on=location.hash==="#admin";document.querySelectorAll(".lampu,header,section,footer,.salju").forEach(e=>{e.hidden=on?e.id!=="admin":e.id==="admin"});if(on)cekSesi()}
+addEventListener("hashchange",route);route();
+</script>
+<script>
+(function(){function melt(e){if(e.dataset.m)return;e.dataset.m=1;const t=e.textContent;let h=0;for(const c of t)h=(h*31+c.charCodeAt(0))>>>0;
+const n=Math.min(9,Math.max(4,Math.round(t.length/4))),sp=document.createElement('span');sp.className='melt';
+const b=document.createElement('b');b.textContent=t;sp.append(b);
+for(let i=0;i<n;i++){const q=((h>>>(i*3))&7)/7,d=document.createElement('i');d.className='dr';d.style.cssText='left:'+(6+i*(88/(n-1)))+'%;--h:'+(.35+q*.6).toFixed(2)+'em;--d:'+(1.8+q*1.6).toFixed(1)+'s;animation-delay:'+(-q*2).toFixed(1)+'s';sp.append(d)}
+e.textContent='';e.append(sp)}
+function run(){document.querySelectorAll('h1,h2,h3').forEach(melt)}
+run();new MutationObserver(run).observe(document.body,{childList:true,subtree:true})})();
+</script>
+</body>
+</html>
